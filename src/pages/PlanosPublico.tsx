@@ -32,7 +32,7 @@ const basePlans: BasePlan[] = [
     popular: true,
     baseFeatures: [
       "Tudo do Básico",
-      "WhatsApp IA (em breve)",
+      "WhatsApp IA",
       "Lembretes automáticos por WhatsApp (até 300 por mês)",
       "Comissões automáticas",
     ],

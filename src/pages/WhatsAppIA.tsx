@@ -241,11 +241,11 @@ const WhatsAppIA = () => {
             <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
               <Clock className="h-5 w-5 text-primary" />
             </div>
-            <p className="text-base font-semibold text-foreground">Atendimento com IA no seu WhatsApp: em breve</p>
+            <p className="text-base font-semibold text-foreground">Conexão de novos números pausada no momento</p>
           </div>
           <p className="text-sm text-muted-foreground max-w-xl">
-            Estamos finalizando a liberação oficial da Meta. Assim que estiver disponível, você conecta o seu número aqui em
-            poucos minutos, sem custo adicional no seu plano.
+            A conexão de novos números está pausada temporariamente. Tente novamente mais tarde ou fale com o nosso
+            suporte.
           </p>
         </div>
       ) : (

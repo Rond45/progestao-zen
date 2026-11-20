@@ -161,13 +161,23 @@ const SECOES: Secao[] = [
     id: "whatsapp",
     titulo: "WhatsApp IA",
     plano: "Pro",
-    serve: "Futuramente, atender seus clientes no WhatsApp com um atendente automático.",
+    serve: "Atender seus clientes no WhatsApp com uma atendente virtual, a qualquer hora: ela tira dúvidas, mostra os horários livres e marca, remarca ou cancela horários na sua Agenda.",
     passos: [
-      "Clique em \"WhatsApp IA\" no menu.",
-      "O atendente automático ainda está em fase de liberação oficial. Quando estiver disponível, a tela mostrará como conectar o seu número.",
+      "Clique em \"WhatsApp IA\" no menu e depois em \"Conectar meu WhatsApp\".",
+      "Abre a janela oficial da Meta (dona do WhatsApp). Entre com a sua conta, escolha o número do negócio e conclua todas as etapas até o final.",
+      "Pronto: a tela mostra \"WhatsApp conectado\" com o número e o aviso \"Online\". A atendente já começa a responder as mensagens que chegarem.",
+      "Em Configurações, na aba do WhatsApp, dê um nome para a sua atendente virtual (ex.: Ana), confira os serviços e preços e clique em \"Salvar configurações\". O botão \"Sincronizar com configurações\" puxa os dados do seu negócio.",
+      "Na página WhatsApp IA você acompanha as \"Conversas\" e as \"Mensagens recentes\" trocadas com os clientes.",
+      "O que a atendente faz: pergunta o nome de quem ainda não conhece e reconhece o cliente que já falou antes; consulta os horários livres dos próximos 7 dias conforme o seu horário de funcionamento; marca, remarca e cancela horários direto na Agenda.",
+      "Se o cliente mandar áudio, foto, vídeo ou figurinha, ela pede com educação que ele escreva a mensagem.",
     ],
     dicas: [
-      "Os lembretes automáticos de agendamento por WhatsApp já funcionam e não dependem dessa liberação. Veja a seção \"Lembretes automáticos\".",
+      "Use um número de WhatsApp Business do próprio negócio, nunca o seu número pessoal. Você pode continuar usando o aplicativo WhatsApp Business no celular normalmente.",
+      "Abra o aplicativo WhatsApp Business pelo menos uma vez a cada 14 dias. Se ficar mais tempo fechado, a conexão é interrompida.",
+      "Se a conexão falhar ou aparecer \"WhatsApp desconectado\", clique de novo em \"Conectar meu WhatsApp\" e vá até a última etapa da janela da Meta. Se continuar, fale com o suporte.",
+      "Quando o cliente pedir para falar com uma pessoa, responda você mesmo pelo aplicativo WhatsApp Business. A atendente não transfere a conversa sozinha.",
+      "Mantenha o horário de funcionamento e a lista de serviços sempre atualizados: é com eles que a atendente responde e oferece horários.",
+      "Seus dados de login da Meta não passam pelo ProGestão+.",
     ],
   },
   {
@@ -183,6 +193,7 @@ const SECOES: Secao[] = [
     dicas: [
       "Cada plano tem um limite mensal de lembretes: Básico até 100, Pro até 300 e Premium até 600.",
       "O cliente precisa ter telefone com WhatsApp no cadastro. Se ele responder SAIR, deixa de receber.",
+      "Os lembretes funcionam em todos os planos e não dependem de conectar o seu número no WhatsApp IA: eles saem pelo número oficial do ProGestão+.",
     ],
   },
   {
@@ -225,6 +236,8 @@ const SECOES: Secao[] = [
     passos: [
       "Esqueci minha senha: na tela de login, clique em \"Esqueci minha senha\", informe seu e-mail e siga o link que chegar.",
       "Como mudar de plano: vá em \"Planos\" e clique em \"Trocar plano\" no plano desejado.",
+      "Como ligar o atendimento pelo WhatsApp: no plano Pro ou Premium, abra \"WhatsApp IA\" e clique em \"Conectar meu WhatsApp\". Veja a seção \"WhatsApp IA\".",
+      "Qual a diferença entre lembretes e WhatsApp IA: os lembretes avisam o cliente antes do horário; o WhatsApp IA conversa com o cliente e marca, remarca ou cancela horários.",
       "Como falar com o suporte: veja a seção \"Precisa de ajuda?\" no final desta página.",
       "Meus dados estão seguros: sim. Cada negócio só enxerga os próprios dados, e o Financeiro tem uma senha extra.",
     ],

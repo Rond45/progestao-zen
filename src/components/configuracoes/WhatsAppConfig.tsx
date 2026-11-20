@@ -269,11 +269,11 @@ const WhatsAppConfig = ({ businessId }: Props) => {
             ) : (
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-yellow-500/10 text-yellow-400 border border-yellow-500/20">
                 <Clock className="h-3.5 w-3.5" />
-                Aguardando ativação
+                Não conectado
               </span>
             )}
             <p className="text-xs text-muted-foreground">
-              A ativação é feita pela equipe ProGestão+ em até 24h após o cadastro.
+              Para conectar, abra a página "WhatsApp IA" no menu e clique em "Conectar meu WhatsApp".
             </p>
           </div>
 
