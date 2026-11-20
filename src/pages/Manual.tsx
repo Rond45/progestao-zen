@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { ArrowUp, BookOpen, LifeBuoy, MessageCircle } from "lucide-react";
+import { ArrowUp, BookOpen, LifeBuoy, MessageCircle, Mail, Clock } from "lucide-react";
+import { SUPORTE } from "@/lib/suporte";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Button } from "@/components/ui/button";
@@ -211,9 +212,10 @@ const SECOES: Secao[] = [
       "Em \"Horário de funcionamento\", defina os horários de cada dia (ou marque como fechado).",
       "Em \"Lembretes automáticos por WhatsApp\", ligue os lembretes e escolha a antecedência.",
       "Em \"Acesso ao Financeiro\", crie ou troque a senha do Financeiro e clique em \"Salvar acesso\".",
+      "Em \"Alterar senha\", informe a senha atual, a nova senha duas vezes e clique em \"Alterar senha\".",
     ],
     dicas: [
-      "Para trocar a senha de entrada no sistema, use \"Esqueci minha senha\" na tela de login.",
+      "Ao alterar a senha de entrada, os outros aparelhos conectados são desconectados. A senha do Financeiro não muda.",
     ],
   },
   {
@@ -312,11 +314,17 @@ const Manual = () => {
         <LifeBuoy className="h-8 w-8 text-primary mx-auto" />
         <h2 className="text-xl font-bold text-foreground">Precisa de ajuda?</h2>
         <p className="text-sm text-foreground">Nosso suporte está pronto para te atender</p>
-        <p className="text-sm text-muted-foreground flex items-center justify-center gap-2">
-          <MessageCircle className="h-4 w-4 text-primary" />
-          Por enquanto, o suporte é feito via WhatsApp/Telegram do responsável pelo produto.
-        </p>
-        <Button onClick={() => navigate("/suporte")}>Ir para o suporte</Button>
+        <div className="text-sm text-muted-foreground space-y-1">
+          <p className="flex items-center justify-center gap-2"><MessageCircle className="h-4 w-4 text-primary" /> WhatsApp: {SUPORTE.whatsappExibicao}</p>
+          <p className="flex items-center justify-center gap-2"><Mail className="h-4 w-4 text-primary" /> E-mail: {SUPORTE.email}</p>
+          <p className="flex items-center justify-center gap-2"><Clock className="h-4 w-4 text-primary" /> {SUPORTE.horario}</p>
+          <p>{SUPORTE.foraHorario}</p>
+        </div>
+        <div className="flex flex-wrap justify-center gap-2">
+          <Button asChild><a href={SUPORTE.whatsappLink} target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a></Button>
+          <Button asChild variant="outline"><a href={SUPORTE.emailLink}>Enviar e-mail</a></Button>
+          <Button variant="outline" onClick={() => navigate("/suporte")}>Ir para o suporte</Button>
+        </div>
       </section>
 
       <div className="flex justify-center pb-6">

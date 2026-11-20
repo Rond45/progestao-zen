@@ -11,6 +11,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import WhatsAppConfig from "@/components/configuracoes/WhatsAppConfig";
 import LembretesConfig from "@/components/configuracoes/LembretesConfig";
+import AlterarSenhaCard from "@/components/configuracoes/AlterarSenhaCard";
 import WorkingHoursSelector, {
   type WeekSchedule,
   getDefaultSchedule,
@@ -354,6 +355,8 @@ const Configuracoes = () => {
             </Button>
           </div>
         </div>
+
+        <AlterarSenhaCard />
 
         {/* Team */}
         <div className="rounded-lg border border-border bg-card p-5">
