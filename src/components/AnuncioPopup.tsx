@@ -4,6 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useBusiness } from "@/hooks/useBusiness";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { X } from "lucide-react";
+import { getManualPending, subscribeManualPending } from "@/lib/manualPopupState";
 
 const SESSION_KEY = "anuncio_visto_v1";
 
@@ -12,6 +13,8 @@ const AnuncioPopup = () => {
   const vertical = business?.vertical;
   const [open, setOpen] = useState(false);
   const [signedUrl, setSignedUrl] = useState<string | null>(null);
+  const [manualPending, setManualPendingState] = useState(getManualPending());
+  useEffect(() => subscribeManualPending(setManualPendingState), []);
 
   const { data: anuncio } = useQuery({
     queryKey: ["anuncio-popup", vertical],
@@ -30,7 +33,7 @@ const AnuncioPopup = () => {
   });
 
   useEffect(() => {
-    if (!anuncio) return;
+    if (!anuncio || manualPending) return;
     if (sessionStorage.getItem(SESSION_KEY) === anuncio.id) return;
     let cancelled = false;
     (async () => {
@@ -44,7 +47,7 @@ const AnuncioPopup = () => {
       }
     })();
     return () => { cancelled = true; };
-  }, [anuncio]);
+  }, [anuncio, manualPending]);
 
   if (!anuncio || !signedUrl) return null;
 

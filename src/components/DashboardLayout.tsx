@@ -17,6 +17,7 @@ import {
   CreditCard,
   Lock,
   Zap,
+  BookOpen,
 } from "lucide-react";
 import Logo from "@/components/Logo";
 import { useAuth } from "@/hooks/useAuth";
@@ -26,6 +27,7 @@ import { usePlan } from "@/hooks/usePlan";
 import { ROUTE_MIN_PLAN, type PlanName } from "@/lib/planAccess";
 import VencimentoGate from "@/components/pagamento/VencimentoGate";
 import AnuncioPopup from "@/components/AnuncioPopup";
+import ManualPrimeiroAcessoPopup from "@/components/ManualPrimeiroAcessoPopup";
 import AvisoGlobalBanner from "@/components/AvisoGlobalBanner";
 
 const navItems: { to: string; icon: any; label: string; end?: boolean; minPlan?: PlanName }[] = [
@@ -40,6 +42,7 @@ const navItems: { to: string; icon: any; label: string; end?: boolean; minPlan?:
   { to: "/dashboard/financeiro", icon: DollarSign, label: "Financeiro" },
   { to: "/dashboard/whatsapp", icon: MessageSquare, label: "WhatsApp IA", minPlan: "pro" },
   { to: "/dashboard/planos", icon: CreditCard, label: "Planos" },
+  { to: "/dashboard/manual", icon: BookOpen, label: "Manual" },
   { to: "/dashboard/configuracoes", icon: Settings, label: "Configurações" },
 ];
 
@@ -158,6 +161,7 @@ const DashboardLayout = () => {
             <Menu className="h-5 w-5" />
           </button>
           <VencimentoGate />
+          <ManualPrimeiroAcessoPopup />
           <AnuncioPopup />
           <Outlet />
         </main>

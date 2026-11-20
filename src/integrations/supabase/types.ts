@@ -683,6 +683,7 @@ export type Database = {
           business_id: string
           created_at: string
           id: string
+          manual_visto_em: string | null
           name: string
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
@@ -691,6 +692,7 @@ export type Database = {
           business_id: string
           created_at?: string
           id?: string
+          manual_visto_em?: string | null
           name: string
           role?: Database["public"]["Enums"]["app_role"]
           user_id: string
@@ -699,6 +701,7 @@ export type Database = {
           business_id?: string
           created_at?: string
           id?: string
+          manual_visto_em?: string | null
           name?: string
           role?: Database["public"]["Enums"]["app_role"]
           user_id?: string

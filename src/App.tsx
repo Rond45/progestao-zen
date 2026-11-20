@@ -27,6 +27,7 @@ import Termos from "./pages/Termos";
 import Privacidade from "./pages/Privacidade";
 import ExclusaoDeDados from "./pages/ExclusaoDeDados";
 import Suporte from "./pages/Suporte";
+import Manual from "./pages/Manual";
 import Planos from "./pages/Planos";
 import PlanosPublico from "./pages/PlanosPublico";
 import RedefinirSenha from "./pages/RedefinirSenha";
@@ -91,6 +92,7 @@ const App = () => {
                   <Route path="whatsapp" element={<PlanGate minPlan="pro" featureKey="whatsapp"><WhatsAppIA /></PlanGate>} />
                   <Route path="configuracoes" element={<Configuracoes />} />
                   <Route path="planos" element={<Planos />} />
+                  <Route path="manual" element={<Manual />} />
                 </Route>
 
                 <Route path="/admin" element={<AdminLogin />} />

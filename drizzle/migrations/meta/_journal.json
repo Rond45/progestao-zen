@@ -36,6 +36,13 @@
       "when": 1794492183668,
       "tag": "0004_vencimento_2359_e_whatsapp_ia_status",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795180043601,
+      "tag": "0005_profiles_manual_visto_em",
+      "breakpoints": true
     }
   ]
 }
